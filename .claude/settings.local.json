@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nfeat: add Onyx architecture docs and notes\n\n- Add 10 Onyx project architecture documents \\(总览、后端核心、Celery任务系统、\n  数据连接器、索引与搜索管道、LLM/AI集成、认证与权限、数据库与存储、前端架构、\n  企业版增强模块\\)\n- Add personal learning notes \\(ComfyUI, agent学习计划, skills思考, etc.\\)\n- Update Obsidian community plugins config\n\n🤖 Generated with [Claude Code]\\(https://claude.com/claude-code\\)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push:*)",
+      "Skill(superpowers:brainstorming)",
+      "Bash(git commit:*)",
+      "Bash(export GH_TOKEN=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)",
+      "Bash(gh repo create:*)",
+      "Bash(curl -X POST -H \"Authorization: token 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\" -H \"Accept: application/vnd.github.v3+json\" https://api.github.com/user/repos -d '{\"\"name\"\":\"\"onyx-ai-portal\"\",\"\"description\"\":\"\"Onyx with unified AI portal integration\"\",\"\"private\"\":false}')",
+      "Bash(git remote:*)",
+      "Bash(git remote add:*)",
+      "Skill(superpowers:writing-plans)",
+      "Skill(superpowers:subagent-driven-development)"
+    ]
+  }
+}
