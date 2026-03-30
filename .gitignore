@@ -59,3 +59,8 @@ node_modules
 
 # plans
 plans/
+.claude/settings.local.json
+
+# Claude Code local settings (may contain secrets)
+.claude/settings.local.json
+.claude/
