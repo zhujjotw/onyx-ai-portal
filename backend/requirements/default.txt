@@ -335,7 +335,7 @@ hpack==4.1.0
     # via h2
 html5lib==1.1
     # via unstructured
-htmldate==1.9.1
+htmldate==1.9.4
     # via trafilatura
 httpcore==1.0.9
     # via
