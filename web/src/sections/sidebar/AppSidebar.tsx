@@ -66,6 +66,7 @@ import {
   SvgOnyxOctagon,
   SvgSearchMenu,
   SvgSettings,
+  SvgActivity,
 } from "@opal/icons";
 import SidebarTabSkeleton from "@/refresh-components/skeletons/SidebarTabSkeleton";
 import BuildModeIntroBackground from "@/app/craft/components/IntroBackground";
@@ -583,6 +584,23 @@ const MemoizedAppSidebarInner = memo(
       ),
       [folded, createProjectModal.toggle, createProjectModal.isOpen]
     );
+
+    const dashboardButton = useMemo(
+      () => (
+        <div data-testid="AppSidebar/dashboard">
+          <SidebarTab
+            icon={SvgActivity}
+            folded={folded}
+            href="/dashboard"
+            selected={activeSidebarTab.isDashboard()}
+          >
+            Dashboard
+          </SidebarTab>
+        </div>
+      ),
+      [folded, activeSidebarTab]
+    );
+
     const handleShowBuildIntro = useCallback(() => {
       setShowIntroAnimation(true);
     }, []);
@@ -682,6 +700,7 @@ const MemoizedAppSidebarInner = memo(
               <div className="flex flex-col">
                 {newSessionButton}
                 {searchChatsButton}
+                {dashboardButton}
                 {isOnyxCraftEnabled && buildButton}
                 {folded && moreAgentsButton}
                 {folded && newProjectButton}

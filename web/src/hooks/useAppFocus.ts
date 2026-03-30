@@ -14,7 +14,8 @@ export type AppFocusType =
   | "new-session"
   | "more-agents"
   | "user-settings"
-  | "shared-chat";
+  | "shared-chat"
+  | "dashboard";
 
 export class AppFocus {
   constructor(public value: AppFocusType) {}
@@ -47,6 +48,10 @@ export class AppFocus {
     return this.value === "user-settings";
   }
 
+  isDashboard(): boolean {
+    return this.value === "dashboard";
+  }
+
   getId(): string | null {
     return typeof this.value === "object" ? this.value.id : null;
   }
@@ -58,7 +63,8 @@ export class AppFocus {
     | "shared-chat"
     | "new-session"
     | "more-agents"
-    | "user-settings" {
+    | "user-settings"
+    | "dashboard" {
     return typeof this.value === "object" ? this.value.type : this.value;
   }
 }
@@ -74,6 +80,9 @@ export default function useAppFocus(): AppFocus {
   // Memoize on the values that determine which AppFocus is constructed.
   // AppFocus is immutable, so same inputs → same instance.
   return useMemo(() => {
+    if (pathname.startsWith("/dashboard")) {
+      return new AppFocus("dashboard");
+    }
     if (pathname.startsWith("/app/shared/")) {
       return new AppFocus("shared-chat");
     }
