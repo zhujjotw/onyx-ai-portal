@@ -467,7 +467,7 @@ locket==1.0.0
     # via
     #   distributed
     #   partd
-lxml==5.3.0
+lxml==6.1.1
     # via
     #   htmldate
     #   justext
