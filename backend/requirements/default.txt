@@ -319,7 +319,7 @@ googleapis-common-protos==1.72.0
     # via
     #   google-api-core
     #   opentelemetry-exporter-otlp-proto-http
-greenlet==3.2.4
+greenlet==3.5.6
     # via
     #   playwright
     #   sqlalchemy
